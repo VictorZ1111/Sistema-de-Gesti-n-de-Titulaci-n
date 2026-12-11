@@ -9,9 +9,9 @@ type Content = "about" | "terms";
 /** Equipo de desarrollo: cada tarjeta lleva a su perfil de GitHub (avatares guardados en public/team). */
 const creators = [
   { name: "William Andres Cabrera Palacios", github: "4NDR3S-01" },
-  { name: "Jennifer Stefanía Tigua Anchundia", github: "JSTA640" },
+  { name: "Jennifer Stefania Tigua Anchundia", github: "JSTA640" },
   { name: "Luis Andres Mendoza Zambrano", github: "Luis-M25" },
-  { name: "Victor Hugo Zambrano Martínez", github: "VictorZ1111" },
+  { name: "Víctor Hugo Zambrano Martínez", github: "VictorZ1111" },
 ];
 
 const REPOSITORY_URL = "https://github.com/4NDR3S-01/Sistema-de-Gesti-n-de-Titulaci-n";
